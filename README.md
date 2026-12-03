@@ -21,6 +21,16 @@ There is also a set of mobile apps for tracking mobile devices themselves:
 
 ## Quick Start
 
+### Instalação Automática em VPS (Ubuntu / Debian)
+
+Execute como `root` na sua VPS para instalar e configurar automaticamente **Java 21, Node.js, PostgreSQL, Traccar (backend + web), filtros anti-pulo, serviço systemd e Nginx + SSL (HTTPS)** opcional caso já possua domínio apontado:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/douglas14031999/traccar/master/setup/install-vps.sh | bash
+```
+
+### Docker Compose
+
 Run Traccar with a production-grade MySQL database using Docker Compose:
 
 ```shell
